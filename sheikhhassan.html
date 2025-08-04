@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shiekh Hassan | QA Engineer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f0f2f5;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(to right, #2c3e50, #34495e);
+      color: white;
+      padding: 80px 20px 60px;
+      text-align: center;
+      position: relative;
+    }
+    .header-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    .logo-animation h1 {
+      font-size: 2.8em;
+      font-weight: 700;
+      animation: glow 2s infinite alternate;
+    }
+    .logo-icon svg {
+      width: 60px;
+      height: 60px;
+      animation: spin 6s linear infinite;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 5px #fff, 0 0 10px #00bfff; }
+      to { text-shadow: 0 0 15px #fff, 0 0 30px #00bfff; }
+    }
+    @keyframes spin {
+      100% { transform: rotate(360deg); }
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: rgba(255,255,255,0.1);
+      border: 2px dashed #00bfff;
+      border-radius: 10px;
+      display: inline-block;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      background: #1a252f;
+      padding: 15px 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 40px;
+      position: relative;
+    }
+    h2::after {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background: #00bfff;
+      display: block;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+    .skills-grid, .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      border: 1px solid #e0e0e0;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    form {
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin: auto;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1em;
+    }
+    button {
+      background: #2c3e50;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      margin-top: 15px;
+      cursor: pointer;
+      font-size: 1em;
+    }
+    button:hover {
+      background: #1a252f;
+    }
+    footer {
+      text-align: center;
+      background: #2c3e50;
+      color: white;
+      padding: 20px 0;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-logo">
+      <div class="logo-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#00bfff">
+          <path d="M50 30a20 20 0 1 0 0.001 40.001A20 20 0 0 0 50 30zm0-20a4 4 0 0 1 4 4v8.2a30.01 30.01 0 0 1 8.5 3.5l5.8-5.8a4 4 0 0 1 5.7 5.7l-5.8 5.8a30.01 30.01 0 0 1 3.5 8.5h8.2a4 4 0 1 1 0 8h-8.2a30.01 30.01 0 0 1-3.5 8.5l5.8 5.8a4 4 0 0 1-5.7 5.7l-5.8-5.8a30.01 30.01 0 0 1-8.5 3.5v8.2a4 4 0 1 1-8 0v-8.2a30.01 30.01 0 0 1-8.5-3.5l-5.8 5.8a4 4 0 0 1-5.7-5.7l5.8-5.8a30.01 30.01 0 0 1-3.5-8.5h-8.2a4 4 0 0 1 0-8h8.2a30.01 30.01 0 0 1 3.5-8.5l-5.8-5.8a4 4 0 0 1 5.7-5.7l5.8 5.8a30.01 30.01 0 0 1 8.5-3.5v-8.2a4 4 0 0 1 4-4z"/>
+        </svg>
+      </div>
+      <div class="logo-animation">
+        <h1>Shiekh Hassan</h1>
+      </div>
+    </div>
+    <p>Software Quality Assurance Engineer</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p style="text-align:center; max-width: 800px; margin: auto;">
+      Detail-oriented Software Engineer with practical experience in manual Software Quality Assurance (SQA). Proficient in test case design, bug tracking (Jira), exploratory testing, and CI/CD practices. Adept at improving software reliability and user experience through structured testing workflows and team collaboration.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="card">Manual Testing</div>
+      <div class="card">Regression Testing</div>
+      <div class="card">Functional Testing</div>
+      <div class="card">Cross-Browser Testing</div>
+      <div class="card">Usability Testing</div>
+      <div class="card">Smoke/Sanity Testing</div>
+      <div class="card">Git & GitHub</div>
+      <div class="card">Jira</div>
+      <div class="card">CI/CD (GitHub Actions)</div>
+      <div class="card">SQL</div>
+      <div class="card">Java</div>
+      <div class="card">JavaScript</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="card">
+        <h3>Sleep Interruptions App (Manual Testing)</h3>
+        <p>Created test cases and performed functional, regression, and exploratory testing for an Android app using Jira and TestRail. Focused on usability and core logic verification.</p>
+      </div>
+      <div class="card">
+        <h3>E-commerce Website QA</h3>
+        <p>Performed manual testing of key workflows such as checkout, login, and search. Reported bugs using Jira and helped improve user interface consistency.</p>
+      </div>
+      <div class="card">
+        <h3>Responsive Login Page</h3>
+        <p>Validated input handling, responsiveness, and error display. Executed tests across multiple browsers and screen sizes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form action="https://formsubmit.co/immhassangr@gmail.com" method="POST">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Shiekh Hassan | QA Engineer Portfolio</p>
+  </footer>
+</body>
+</html>
